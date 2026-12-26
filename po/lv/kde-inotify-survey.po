@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kde-inotify-survey package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kde-inotify-survey\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:54+0000\n"
-"PO-Revision-Date: 2024-09-24 16:47+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -33,10 +34,10 @@ msgid ""
 "correctly. Either close some applications or increase the limit. Currently "
 "using %1% of instances and %2% of watches."
 msgstr ""
-"Datņu izmaiņas vēlas pārraudzīt pārāk liels programmu skaits! Kad vairs "
-"nebūs pieejama brīva kapacitāte, datņu pārraudzība vairs nevarēs notikt "
-"korekti. Vai nu aizveriet kādu no šīm programmām, vai arī palieliniet "
-"limitu. Šobrīd izmanto %1 % no instancēm un %2 % no pārraudzības resursiem."
+"Datņu izmaiņas vēlas pārraudzīt pārāk liels lietotņu skaits! Kad vairs nebūs "
+"pieejama brīva kapacitāte, datņu pārraudzība vairs nevarēs notikt korekti. "
+"Vai nu aizveriet kādu no šīm lietotnēm, vai arī palieliniet limitu. Šobrīd "
+"izmanto %1 % no instancēm un %2 % no pārraudzības resursiem."
 
 #: kded/kded.cpp:138
 #, kde-format
@@ -48,11 +49,11 @@ msgid ""
 "to recover additional resources. Currently using %1% of instances and %2% of "
 "watches."
 msgstr ""
-"Datņu izmaiņas vēlas pārraudzīt pārāk liels programmu skaits! Kad vairs "
-"nebūs pieejama brīva kapacitāte, datņu pārraudzība vairs nevarēs notikt "
-"korekti. Šo kapacitāti nevar palielināt. Mēģiniet aizvērt kādas no šīm "
-"programmām, lai iegūtu vairāk brīvu resursu. Šobrīd izmanto %1 % no "
-"instancēm un %2 % no pārraudzības resursiem."
+"Datņu izmaiņas vēlas pārraudzīt pārāk liels lietotņu skaits! Kad vairs nebūs "
+"pieejama brīva kapacitāte, datņu pārraudzība vairs nevarēs notikt korekti. "
+"Šo kapacitāti nevar palielināt. Mēģiniet aizvērt kādas no šīm lietotnēm, lai "
+"iegūtu vairāk brīvu resursu. Šobrīd izmanto %1 % no instancēm un %2 % no "
+"pārraudzības resursiem."
 
 #: kded/kded.cpp:145
 #, kde-format
@@ -75,9 +76,9 @@ msgid ""
 "correctly. Either close some applications or increase the limit. Currently "
 "using %1% of instances and %2% of watches."
 msgstr ""
-"Sistēmā atvērtās programmas mēģina pārraudzīt izmaiņas pārāk daudzās datnēs! "
+"Sistēmā atvērtās lietotnes mēģina pārraudzīt izmaiņas pārāk daudzās datnēs! "
 "Kad vairs nebūs pieejama brīva kapacitāte, datņu pārraudzība vairs nevarēs "
-"notikt korekti. Vai nu aizveriet kādu no šīm programmām, vai arī palieliniet "
+"notikt korekti. Vai nu aizveriet kādu no šīm lietotnēm, vai arī palieliniet "
 "limitu. Šobrīd izmanto %1 % no instancēm un %2 % no pārraudzības resursiem."
 
 #: kded/kded.cpp:162
@@ -90,10 +91,10 @@ msgid ""
 "to recover additional resources. Currently using %1% of instances and %2% of "
 "watches."
 msgstr ""
-"Sistēmā atvērtās programmas mēģina pārraudzīt izmaiņas pārāk daudzās datnēs! "
+"Sistēmā atvērtās lietotnes mēģina pārraudzīt izmaiņas pārāk daudzās datnēs! "
 "Kad vairs nebūs pieejama brīva kapacitāte, datņu pārraudzība vairs nevarēs "
 "notikt korekti. Šo kapacitāti nevar palielināt. Mēģiniet aizvērt kādas no "
-"šīm programmām, lai iegūtu vairāk brīvu resursu. Šobrīd izmanto %1 % no "
+"šīm lietotnēm, lai iegūtu vairāk brīvu resursu. Šobrīd izmanto %1 % no "
 "instancēm un %2 % no pārraudzības resursiem."
 
 #: kded/kded.cpp:169
